@@ -1,3 +1,10 @@
+name: Lesson 6
+
+on:
+  push:
+    branches:
+      - lesson-6
+
 jobs:
   deploy:
     # needs: [function_test]
